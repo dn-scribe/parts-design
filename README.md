@@ -68,6 +68,12 @@ render; click the STL/GLB links in a part's own README to open GitHub's real 3D 
   <td><code>make samsung-c34-clip</code></td>
   <td>Saddle + counterweight tail for a thin, rounded, bezel-less monitor top edge (measured on a Samsung C34H89x — nothing to clamp). Prints as <b>one flat piece with two living hinges</b>: fold the ~50&nbsp;mm back tail down the monitor back (counterweight) and a short front flap over the front edge (backstop), and the saddle is trapped on the edge at any spot. No clamp, no adhesive, no pin. Same swivel cup + puck. Flat, cup-up, no supports.</td>
 </tr>
+<tr>
+  <td><a href="designs/grip-rail-clamp/"><img src="designs/grip-rail-clamp/outputs/preview.png" width="160" alt="grip-rail-clamp preview" /></a></td>
+  <td><a href="designs/grip-rail-clamp/"><b>Grip Rail Clamp</b></a><br /><code>grip-rail-clamp</code></td>
+  <td><code>make grip-rail-clamp</code></td>
+  <td>Reinforced 3-part repair for a broken PLA rail-clamp handle: a customer's original one-piece print snapped at a thin web stacked across weak FDM layers. Cuts the original mesh into a rigid body + two jaw arms, drills M3 insert/screw holes, and rotates each jaw 90° so the web that cracked builds in-plane instead. Rejoin with 4 heat-set inserts + 4 M3 SHCS.</td>
+</tr>
 </table>
 
 Add a row here (preview.png, folder name, `make <name>` command, one-line description) whenever

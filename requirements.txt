@@ -6,3 +6,14 @@
 trimesh
 matplotlib
 numpy
+# manifold3d: trimesh's boolean-op backend (cut/drill operations on
+# imported meshes - see designs/grip-rail-clamp/generate.py). Not needed
+# by designs that only build from FreeCAD Part primitives, but installed
+# repo-wide here since every design goes through the same two-Python setup.
+manifold3d
+# networkx + shapely + rtree: trimesh's plane-slice/cap
+# (slice_plane(cap=True)) needs all three to build the capping polygon -
+# same mesh-editing design as manifold3d above.
+networkx
+shapely
+rtree
